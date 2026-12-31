@@ -1,3 +1,5 @@
+package FirstProblem;
+
 import java.util.*;
 
 // Everything for the first problem
@@ -6,7 +8,7 @@ public class KCenters {
     private final List<Area> areas;
     private final int k;
 
-    KCenters(List<Area> areas, int k) { this.areas = areas; this.k = k; }
+    public KCenters(List<Area> areas, int k) { this.areas = areas; this.k = k; }
 
     private List<Area> best;
     private double bestRadius;

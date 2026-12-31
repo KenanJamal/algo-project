@@ -1,3 +1,5 @@
+package FirstProblem;
+
 public class Request {
     final Area area;
     final Resources needed;

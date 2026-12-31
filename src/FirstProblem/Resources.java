@@ -1,3 +1,5 @@
+package FirstProblem;
+
 public class Resources {
     int teams, fuel, medicine, food;
     Resources(int teams, int fuel, int medicine, int food) {

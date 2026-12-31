@@ -1,3 +1,5 @@
+package FirstProblem;
+
 import java.util.*;
 
 public class Center {

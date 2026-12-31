@@ -1,3 +1,5 @@
+package FirstProblem;
+
 public class Area {
     final String name;
     final double x, y;
