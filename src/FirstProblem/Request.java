@@ -9,5 +9,6 @@ public class Request {
         this.priority = priority; this.beneficiaries = beneficiaries;
     }
 
-    long value() { return (long) priority * beneficiaries; }
+    // used in dp to sort over b then p
+    long value() { return beneficiaries * 1_000_000L + priority; }
 }

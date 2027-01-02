@@ -8,7 +8,14 @@ public class Resources {
     boolean covers(Resources r) {
         return teams >= r.teams && fuel >= r.fuel && medicine >= r.medicine && food >= r.food;
     }
+
+    void add(Resources r) {
+        teams += r.teams; fuel += r.fuel; medicine += r.medicine; food += r.food;
+    }
+
     void subtract(Resources r) {
         teams -= r.teams; fuel -= r.fuel; medicine -= r.medicine; food -= r.food;
     }
+
+    Resources copy() { return new Resources(teams, fuel, medicine, food); }
 }
